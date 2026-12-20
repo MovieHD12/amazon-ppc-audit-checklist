@@ -1,0 +1,654 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:,">
+<title>Amazon PPC Audit Checklist 2027: 27 Checks Before You Increase Ad Spend</title>
+<meta name="description" content="Score your Amazon PPC account against 27 checks — break-even ACoS, wasted spend, search terms, bids, placements, budgets and listing conversion — before you raise ad spend.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600&family=IBM+Plex+Sans:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:#f4f5f7;--paper:#fff;--ink:#14213d;--body:#33415c;--muted:#66738c;--line:#dde2ec;--navy:#0d1b33;--navy2:#13294d;--amber:#e07b12;--amber-soft:#fdf0e0;--green:#177245;--green-soft:#e6f4ec;--red:#b42318;--red-soft:#fdecea;--chip:#eef1f6}
+@media(prefers-color-scheme:dark){:root{--bg:#0b1120;--paper:#121c30;--ink:#eef2fa;--body:#c3cddd;--muted:#93a1ba;--line:#263453;--navy:#0a1526;--navy2:#10203c;--amber:#f59e42;--amber-soft:#2c2012;--green:#4cc38a;--green-soft:#12291d;--red:#ff8a7a;--red-soft:#2d1714;--chip:#1a2742}}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--body);font:16.5px/1.65 "IBM Plex Sans",system-ui,sans-serif;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+h1,h2,h3{color:var(--ink);font-family:"Source Serif 4",Georgia,serif;line-height:1.15;margin:0}
+a{color:var(--amber);font-weight:600}button{font:inherit;cursor:pointer;min-height:40px}
+#progress{position:fixed;inset:0 auto auto 0;height:3px;background:var(--amber);width:0;z-index:60}
+.topbar{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--paper) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.topbar-in{max-width:1180px;margin:auto;padding:8px 20px;display:flex;align-items:center;gap:14px}
+.brand{font-family:"IBM Plex Mono",monospace;font-size:13px;font-weight:600;letter-spacing:.08em;color:var(--ink);text-transform:uppercase;white-space:nowrap}
+.brand b{color:var(--amber)}
+.topnav{display:flex;gap:2px;margin-left:auto;overflow-x:auto;scrollbar-width:none}.topnav::-webkit-scrollbar{display:none}
+.topnav a{color:var(--muted);text-decoration:none;font-size:13.5px;font-weight:500;padding:8px 10px;white-space:nowrap;border-radius:8px}
+.topnav a:hover{color:var(--ink);background:var(--chip)}
+.score-pill{margin-left:6px;background:var(--navy);color:#fff;border-radius:999px;padding:7px 14px;font-family:"IBM Plex Mono",monospace;font-size:13px;font-weight:600;white-space:nowrap}
+.score-pill b{color:#ffb25e}
+.hero{background:linear-gradient(160deg,var(--navy) 55%,var(--navy2));color:#dbe4f5}
+.hero-in{max-width:1180px;margin:auto;padding:52px 20px 44px;display:grid;grid-template-columns:1.55fr .9fr;gap:44px;align-items:center}
+.eyebrow{font-family:"IBM Plex Mono",monospace;font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:#ffb25e;margin:0 0 14px}
+.hero h1{color:#fff;font-size:clamp(32px,4.6vw,52px);font-weight:700;letter-spacing:-.01em}
+.hero h1 em{font-style:normal;color:#ffb25e}
+.answer{margin:20px 0 0;font-size:17.5px;line-height:1.65;max-width:62ch}
+.answer strong{color:#fff}
+.hero-meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
+.hero-meta span{border:1px solid #33507e;border-radius:999px;padding:6px 13px;font-size:13px;color:#c9d6ee}
+.hero-meta b{color:#fff;font-family:"IBM Plex Mono",monospace}
+.dial-card{background:rgba(255,255,255,.05);border:1px solid #2b4670;border-radius:18px;padding:24px;text-align:center}
+.dial{position:relative;width:190px;height:190px;margin:0 auto}
+.dial svg{transform:rotate(-90deg)}
+.dial .track{stroke:#27436e}.dial .arc{stroke:#f59e42;transition:stroke-dashoffset .5s ease,stroke .3s}
+.dial-center{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.dial-score{font-family:"IBM Plex Mono",monospace;font-size:44px;font-weight:600;color:#fff;line-height:1}
+.dial-of{font-size:13px;color:#9db2d4;margin-top:4px}
+.dial-verdict{margin:16px 0 4px;font-weight:600;color:#fff;font-size:16px}
+.dial-note{margin:0;font-size:13.5px;color:#9db2d4}
+.btn{display:inline-block;background:var(--amber);color:#fff!important;text-decoration:none;font-weight:600;border-radius:10px;padding:12px 20px;border:0}
+.btn:hover{filter:brightness(1.07)}
+.btn.ghost{background:transparent;border:1px solid var(--line);color:var(--ink)!important}
+.wrap{max-width:1180px;margin:auto;padding:0 20px;display:grid;grid-template-columns:228px minmax(0,1fr);gap:44px}
+aside.toc{position:sticky;top:64px;align-self:start;padding:34px 0}
+.toc h4{font-family:"IBM Plex Mono",monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:0 0 10px}
+.toc a{display:flex;justify-content:space-between;gap:8px;color:var(--body);text-decoration:none;font-size:14px;padding:7px 10px;border-radius:8px;border-left:2px solid var(--line)}
+.toc a:hover,.toc a.on{background:var(--paper);color:var(--ink);border-left-color:var(--amber)}
+.toc a span{font-family:"IBM Plex Mono",monospace;font-size:12px;color:var(--muted)}
+.toc .toc-cta{margin-top:18px;background:var(--navy);border-radius:14px;padding:16px;color:#c9d6ee;font-size:13.5px;line-height:1.55}
+.toc .toc-cta strong{color:#fff;display:block;font-size:14.5px;margin-bottom:5px}
+.toc .toc-cta .btn{display:block;text-align:center;margin-top:12px;padding:10px 12px;font-size:14px}
+main{padding:34px 0 30px;min-width:0}
+.lede{font-size:17.5px}
+section.block,.cat{margin-top:44px}
+.block>h2,.cat-head h2{font-size:clamp(24px,3vw,31px)}
+.block>p{margin:12px 0}
+.reports{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:10px;margin:18px 0 6px;padding:0;list-style:none}
+.reports li{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:13px 15px;font-size:14px;line-height:1.5}
+.reports b{display:block;color:var(--ink);font-size:14.5px}
+.note{background:var(--amber-soft);border:1px solid color-mix(in srgb,var(--amber) 35%,transparent);border-radius:14px;padding:16px 18px;margin:18px 0;font-size:15px}
+.note b{color:var(--ink)}
+.bands{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:18px 0}
+.band{background:var(--paper);border:1px solid var(--line);border-top:4px solid var(--muted);border-radius:14px;padding:18px;transition:.25s}
+.band .range{font-family:"IBM Plex Mono",monospace;font-size:26px;font-weight:600;color:var(--ink)}
+.band p{margin:6px 0 0;font-size:14.5px;line-height:1.55}
+.band .next{margin-top:10px;font-weight:600;color:var(--ink);font-size:14px}
+.band.good{border-top-color:var(--green)}.band.mid{border-top-color:var(--amber)}.band.bad{border-top-color:var(--red)}
+.band.lit{box-shadow:0 10px 30px rgba(13,27,51,.14);transform:translateY(-3px)}
+.calc{background:var(--navy);border-radius:18px;padding:26px;color:#dbe4f5;margin-top:18px}
+.calc h3{color:#fff;font-size:22px}
+.calc p{margin:8px 0 18px;font-size:15px;max-width:64ch}
+.calc-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.calc label{font-size:12.5px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:#9db2d4;display:block}
+.calc input{width:100%;margin-top:6px;background:#0a1526;border:1px solid #2b4670;border-radius:10px;color:#fff;font:600 18px "IBM Plex Mono",monospace;padding:11px 12px;min-height:48px}
+.calc input:focus{outline:2px solid var(--amber);outline-offset:1px}
+.calc-out{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:16px}
+.calc-out div{background:rgba(255,255,255,.06);border:1px solid #2b4670;border-radius:12px;padding:14px 16px}
+.calc-out span{display:block;font-size:12.5px;text-transform:uppercase;letter-spacing:.05em;color:#9db2d4}
+.calc-out strong{font-family:"IBM Plex Mono",monospace;font-size:26px;color:#fff}
+.calc-verdict{margin:16px 0 0;font-size:15px;background:rgba(245,158,66,.12);border:1px solid rgba(245,158,66,.4);border-radius:10px;padding:12px 15px}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 4px}
+.filters button{border:1px solid var(--line);background:var(--paper);color:var(--body);border-radius:999px;padding:8px 15px;font-size:13.5px;font-weight:600}
+.filters button[aria-pressed="true"]{background:var(--navy);color:#fff;border-color:var(--navy)}
+.cat-head{position:relative;margin-bottom:6px}
+.cat-range{font-family:"IBM Plex Mono",monospace;font-size:12px;letter-spacing:.13em;text-transform:uppercase;color:var(--amber);font-weight:600}
+.cat-sub{margin:5px 0 12px;color:var(--muted);font-size:16px}
+.cat-bar{height:5px;background:var(--line);border-radius:99px;overflow:hidden;max-width:420px;display:inline-block;width:60%;vertical-align:middle}
+.cat-fill{display:block;height:100%;width:0;background:var(--green);border-radius:99px;transition:width .4s}
+.cat-count{font-family:"IBM Plex Mono",monospace;font-size:12.5px;color:var(--muted);margin-left:10px}
+.check{display:grid;grid-template-columns:56px 1fr;gap:6px;background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:20px 22px 18px;margin-top:12px;transition:border-color .25s}
+.check.is-pass{border-color:color-mix(in srgb,var(--green) 55%,transparent)}
+.check.is-fail{border-color:color-mix(in srgb,var(--red) 50%,transparent)}
+.check-num{font-family:"IBM Plex Mono",monospace;font-size:21px;font-weight:600;color:var(--muted);padding-top:2px}
+.is-pass .check-num{color:var(--green)}.is-fail .check-num{color:var(--red)}
+.check h3{font-size:19.5px}
+.check p{margin:8px 0 0;font-size:15.5px}
+.verdict{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:15px;padding-top:14px;border-top:1px dashed var(--line)}
+.vlabel{font-size:13px;font-weight:600;color:var(--muted);margin-right:2px}
+.vbtn{border:1.5px solid var(--line);background:transparent;color:var(--body);border-radius:999px;padding:8px 16px;font-size:14px;font-weight:600}
+.vbtn.pass[aria-pressed="true"]{background:var(--green);border-color:var(--green);color:#fff}
+.vbtn.fail[aria-pressed="true"]{background:var(--red);border-color:var(--red);color:#fff}
+.example{margin-top:14px;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:15px 16px}
+.exlabel{margin:0 0 10px!important;font-weight:600;color:var(--ink);font-size:14.5px!important}
+table{width:100%;border-collapse:collapse;font-size:14.5px}
+th{text-align:left;font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);padding:7px 10px;border-bottom:2px solid var(--line)}
+td{padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+.num{font-family:"IBM Plex Mono",monospace;white-space:nowrap}
+.exnote{font-size:14.5px!important}
+.callout{margin-top:44px;background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:26px 28px}
+.callout-tag{font-family:"IBM Plex Mono",monospace;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--amber);font-weight:600}
+.callout h2{font-size:clamp(23px,3vw,29px);margin-top:8px}
+.callout p{margin:12px 0 0}
+.four{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-top:18px}
+.four div{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:13px 15px;font-size:14px;font-weight:500;color:var(--ink)}
+.four strong{display:block;font-family:"IBM Plex Mono",monospace;color:var(--amber);font-size:18px;margin-bottom:3px}
+.fixlist{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:24px 26px;margin-top:18px}
+.fixlist ol{margin:12px 0 0;padding-left:22px}
+.fixlist li{margin:7px 0}
+.fixlist .empty{color:var(--muted);margin:10px 0 0}
+.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+details{background:var(--paper);border:1px solid var(--line);border-radius:14px;margin-top:10px}
+summary{cursor:pointer;padding:16px 20px;font-weight:600;color:var(--ink);font-size:16px;list-style:none;display:flex;justify-content:space-between;gap:14px;align-items:center;min-height:52px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-family:"IBM Plex Mono",monospace;font-size:20px;color:var(--amber)}
+details[open] summary::after{content:"–"}
+details p{margin:0;padding:0 20px 18px;font-size:15.5px}
+.cta-final{background:linear-gradient(150deg,var(--navy) 50%,var(--navy2));border-radius:20px;padding:34px 32px;color:#dbe4f5;margin-top:44px}
+.cta-final h2{color:#fff;font-size:clamp(25px,3.4vw,34px)}
+.cta-final p{margin:13px 0;max-width:64ch}
+.cta-final .btn{margin-top:8px;font-size:16.5px;padding:14px 24px}
+.print-wrap{overflow-x:auto;background:var(--paper);border:1px solid var(--line);border-radius:16px;margin-top:16px}
+.print-wrap td.box{text-align:center;font-size:17px;width:64px}
+.print-wrap tr.done-pass td[data-box="pass"],.print-wrap tr.done-fail td[data-box="fail"]{color:var(--amber);font-weight:700}
+.yourscore{font-family:"IBM Plex Mono",monospace;font-size:17px;color:var(--ink);font-weight:600;margin:16px 2px 0}
+footer{border-top:1px solid var(--line);margin-top:50px}
+.foot-in{max-width:1180px;margin:auto;padding:26px 20px 110px;display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;font-size:13.5px;color:var(--muted)}
+.sticky-score{position:fixed;left:0;right:0;bottom:0;z-index:55;background:var(--navy);color:#dbe4f5;padding:10px 16px calc(10px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));display:none;align-items:center;gap:14px;box-shadow:0 -8px 30px rgba(0,0,0,.25)}
+.sticky-score .ss-num{font-family:"IBM Plex Mono",monospace;font-size:20px;font-weight:600;color:#fff;white-space:nowrap}
+.sticky-score .ss-txt{font-size:13px;line-height:1.35;flex:1}
+.sticky-score .btn{padding:10px 15px;font-size:14px;white-space:nowrap}
+@media(max-width:920px){.wrap{grid-template-columns:1fr}aside.toc{display:none}.hero-in{grid-template-columns:1fr;padding-top:38px}.dial-card{max-width:420px}}
+@media(max-width:640px){.bands{grid-template-columns:1fr}.calc-grid{grid-template-columns:1fr 1fr}.calc-out{grid-template-columns:1fr}.check{grid-template-columns:1fr;padding:18px}.check-num{font-size:15px}.topnav{display:none}.score-pill{margin-left:auto}.sticky-score{display:flex}.foot-in{padding-bottom:130px}body{font-size:16px}}
+@media print{.topbar,.sticky-score,#progress,.filters,.verdict,.actions,aside.toc{display:none!important}.wrap{grid-template-columns:1fr}.hero{background:#fff;color:#000}.hero h1,.answer strong{color:#000}body{background:#fff}}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"How do I audit my Amazon PPC account?","acceptedAnswer":{"@type":"Answer","text":"Pull 60 days of search term, targeting and placement reports, a bulk operations file and Business Reports. Check break-even ACoS first, then structure, wasted spend, bids, placements, budgets and listing conversion. Rank fixes by money, not by how easy they look."}},
+{"@type":"Question","name":"What does an Amazon PPC audit include?","acceptedAnswer":{"@type":"Answer","text":"A full audit covers profit margin, campaign structure, match types, negative keywords, search term harvesting, product targeting, bidding strategy, placement adjustments, budget pacing, listing health, TACoS and change history."}},
+{"@type":"Question","name":"Why is my Amazon ACoS so high?","acceptedAnswer":{"@type":"Answer","text":"The usual causes are non-converting search terms, loose auto or broad match, bids above the value of a click and a listing that does not convert. Check search terms and conversion rate before you cut bids across the account."}},
+{"@type":"Question","name":"How much wasted ad spend is normal on Amazon?","acceptedAnswer":{"@type":"Answer","text":"There is no safe normal number for every brand. Measure your own wasted spend: clicks with zero orders, sorted by spend, over 60 days. If that total can fund your best exact terms for days, it is too high for your account."}},
+{"@type":"Question","name":"Why do my Amazon ads get clicks but no sales?","acceptedAnswer":{"@type":"Answer","text":"Either the search terms do not match the product, or the listing and offer do not close the sale. Compare ad conversion rate with Unit Session Percentage, then check price, rating, main image, stock and delivery promise against top rivals."}},
+{"@type":"Question","name":"How often should I audit Amazon PPC?","acceptedAnswer":{"@type":"Answer","text":"Full audit every quarter and before peak events. Search terms weekly, bids and budgets monthly. Launch accounts need closer checks until conversion data is steady."}},
+{"@type":"Question","name":"When should I hire an Amazon PPC agency?","acceptedAnswer":{"@type":"Answer","text":"Hire help when ad spend is material, ACoS sits above break-even, structure is hard to read or ads and listing work must move together. Ask the agency to show its audit method, its fix order and how profit will be judged."}}]}
+</script>
+</head>
+<body>
+<div id="progress"></div>
+<header class="topbar"><div class="topbar-in">
+<span class="brand">Brandeonix <b>·</b> PPC Audit</span>
+<nav class="topnav"><a href="#how">How to audit</a><a href="#score">Scoring</a><a href="#calculator">Calculator</a><a href="#profit">27 checks</a><a href="#faq">FAQ</a><a href="#printable">Printable</a></nav>
+<span class="score-pill">Score <b id="pillScore">0 / 27</b></span>
+</div></header>
+
+<div class="hero"><div class="hero-in">
+<div>
+<p class="eyebrow">Amazon PPC Audit Checklist · 2027</p>
+<h1>27 checks before you <em>increase ad spend</em></h1>
+<p class="answer"><strong>Answer in short:</strong> an Amazon PPC audit checks profit first, then campaign structure, search terms, bids, placements, budgets and the product listing. Do not raise ad spend until you know your break-even ACoS, your wasted spend and which search terms actually sell. The 27 checks below show where money leaks, where sales are capped and what to fix first.</p>
+<div class="hero-meta"><span><b>27</b> pass / fail checks</span><span><b>60 days</b> of report data</span><span><b>5</b> reports to pull</span><span><b>6</b> areas scored</span></div>
+</div>
+<div class="dial-card" aria-live="polite">
+<div class="dial"><svg width="190" height="190" viewBox="0 0 190 190"><circle class="track" cx="95" cy="95" r="82" fill="none" stroke-width="13"/><circle class="arc" id="arc" cx="95" cy="95" r="82" fill="none" stroke-width="13" stroke-linecap="round" stroke-dasharray="515" stroke-dashoffset="515"/></svg>
+<div class="dial-center"><span class="dial-score" id="dialScore">0</span><span class="dial-of">of 27 passed</span></div></div>
+<p class="dial-verdict" id="dialVerdict">Score your account as you read</p>
+<p class="dial-note" id="dialNote">Mark each check pass or fail. Your verdict and fix list build themselves below.</p>
+</div>
+</div></div>
+
+<div class="wrap">
+<aside class="toc"><h4>On this page</h4>
+<a href="#how">How to audit <span>5 reports</span></a>
+<a href="#score">What score is good? <span>3 bands</span></a>
+<a href="#calculator">Break-even calculator <span>$</span></a>
+<a href="#profit">Profit checks <span>1–4</span></a>
+<a href="#structure">Structure checks <span>5–9</span></a>
+<a href="#search">Search term checks <span>10–14</span></a>
+<a href="#bids">Bids &amp; budgets <span>15–19</span></a>
+<a href="#listing">Listing checks <span>20–23</span></a>
+<a href="#measure">Measurement <span>24–27</span></a>
+<a href="#faq">FAQ <span>7</span></a>
+<a href="#printable">Printable checklist <span>☐</span></a>
+<div class="toc-cta"><strong>Want a second pair of eyes?</strong>Bring your last 60 days of spend and your score. We'll show where the money leaks first.
+<a class="btn" href="https://brandeonix.com/get-started/">Request Your Free Amazon Account Audit</a></div>
+</aside>
+
+<main>
+<section class="block" id="how" style="margin-top:0">
+<h2>How do I audit my Amazon PPC account?</h2>
+<p class="lede">Pull the same date range for every report. For most brands, the last 60 days gives enough clicks to judge search terms without letting old launch data hide current problems.</p>
+<p>You need five things open:</p>
+<ul class="reports">
+<li><b>Search term report</b>For Sponsored Products and Sponsored Brands</li>
+<li><b>Targeting report</b>Keywords, ASIN targets and category targets</li>
+<li><b>Placement report</b>Top of search, rest of search and product pages</li>
+<li><b>Bulk operations file</b>Campaign structure, bids, budgets and bidding strategy</li>
+<li><b>Business Reports</b>In Seller Central — total sales, sessions and Unit Session Percentage</li>
+</ul>
+<p>Score each check as pass or fail. A fail is not a reason to panic. It is a job for the fix list, ranked by money.</p>
+<div class="note"><b>New for a 2027 audit:</b> in 2026, Amazon brought sponsored ads and the former Amazon DSP buying experience together in Amazon Ads Agent, with sponsored ads, Display, Video and Audio and Full-Funnel Campaigns in one platform. Rollout and access vary by account and marketplace, so check which campaign types your account actually has before you audit the structure. Do not judge a new campaign type with an old checklist habit.</div>
+</section>
+
+<section class="block" id="score">
+<h2>What is a good score on this Amazon PPC audit?</h2>
+<p>Count your passes out of 27.</p>
+<div class="bands">
+<div class="band good" data-band="good"><span class="range">23–27</span><p>The account has a clear structure and the main leaks are closed.</p><p class="next">Scale the proven terms slowly and recheck every month.</p></div>
+<div class="band mid" data-band="mid"><span class="range">16–22</span><p>Sales are coming in, but wasted spend or a weak listing is holding profit back.</p><p class="next">Fix the failed checks before you raise budgets.</p></div>
+<div class="band bad" data-band="bad"><span class="range">0–15</span><p>Spend is running ahead of the numbers.</p><p class="next">Stop scaling, fix profit math and search terms first.</p></div>
+</div>
+
+<div class="calc" id="calculator">
+<h3>Break-even ACoS &amp; max CPC calculator</h3>
+<p>Checks 1 and 2, done for your product. Enter your numbers — the bid ceiling is not a guess once you see it.</p>
+<div class="calc-grid">
+<label>Selling price ($)<input id="cPrice" type="number" inputmode="decimal" min="0" step="0.01" value="30"></label>
+<label>Profit before ads / order ($)<input id="cProfit" type="number" inputmode="decimal" min="0" step="0.01" value="9"></label>
+<label>Conversion rate (%)<input id="cConv" type="number" inputmode="decimal" min="0" step="0.1" value="10"></label>
+<label>What you pay per click ($)<input id="cCpc" type="number" inputmode="decimal" min="0" step="0.01" value="1.20"></label>
+</div>
+<div class="calc-out">
+<div><span>Break-even ACoS</span><strong id="oBe">30.0%</strong></div>
+<div><span>Maximum cost per click</span><strong id="oMax">$0.90</strong></div>
+<div><span>Clicks per order</span><strong id="oClicks">10</strong></div>
+</div>
+<p class="calc-verdict" id="oVerdict" aria-live="polite"></p>
+</div>
+</section>
+
+<section class="block" id="checks-intro">
+<h2>The 27 checks</h2>
+<p>Work top to bottom — profit before bids, always. Use the filters if you only have ten minutes: start with <strong>Profit</strong> and <strong>Search terms</strong>, where the money usually leaks first.</p>
+<div class="filters" role="group" aria-label="Filter checks by area">
+<button type="button" data-filter="all" aria-pressed="true">All 27</button>
+<button type="button" data-filter="profit" aria-pressed="false">Profit 1–4</button>
+<button type="button" data-filter="structure" aria-pressed="false">Structure 5–9</button>
+<button type="button" data-filter="search" aria-pressed="false">Search terms 10–14</button>
+<button type="button" data-filter="bids" aria-pressed="false">Bids &amp; budgets 15–19</button>
+<button type="button" data-filter="listing" aria-pressed="false">Listing 20–23</button>
+<button type="button" data-filter="measure" aria-pressed="false">Measurement 24–27</button>
+<button type="button" data-filter="fail" aria-pressed="false">My fails only</button>
+</div>
+</section>
+
+<section class="cat" id="profit"><header class="cat-head"><span class="cat-range">Checks 1–4</span><h2>Profit checks</h2><p class="cat-sub">Is the ad sale making money?</p>
+    <div class="cat-bar"><span class="cat-fill" data-fill="profit"></span></div><span class="cat-count" data-count="profit">0 / 4 passed</span></header>
+    <article class="check" data-cat="profit" data-n="1" data-title="Break-even ACoS known for every hero ASIN">
+        <div class="check-num">01</div><div class="check-body"><h3>Do you know your break-even ACoS for every hero ASIN?</h3><p>Break-even ACoS is profit before ads divided by selling price, times 100. If ACoS sits above that number, the ad sale loses money unless it brings a clear gain in organic rank, repeat orders or Subscribe &amp; Save value. One account-wide target ACoS is not enough when margins differ by ASIN.</p>
+        <div class="verdict" role="group" aria-label="Mark check 1 pass or fail">
+        <span class="vlabel">Your account:</span>
+        <button type="button" class="vbtn pass" data-v="pass" aria-pressed="false">✓ Pass</button>
+        <button type="button" class="vbtn fail" data-v="fail" aria-pressed="false">✕ Fail — fix it</button>
+        </div></div></article>
+<article class="check" data-cat="profit" data-n="2" data-title="Maximum cost per click known">
+        <div class="check-num">02</div><div class="check-body"><h3>Do you know your maximum cost per click?</h3><p>A click is worth your conversion rate times the profit on one order. If a keyword costs more than that, week after week, the bid is too high for the margin. Amazon suggested bids do not know your product cost, referral fee, FBA fee or return rate. Your numbers decide the bid ceiling.</p><div class="example"><p class="exlabel">Work it once with real numbers — the bid ceiling stops being a guess</p>
+            <table><thead><tr><th>Example</th><th>Number</th><th>Math</th></tr></thead><tbody>
+            <tr><td>Selling price</td><td class="num">$30</td><td>—</td></tr>
+            <tr><td>Profit before ads, per order</td><td class="num">$9</td><td>After product cost, referral fee and FBA fee</td></tr>
+            <tr><td>Break-even ACoS</td><td class="num"><strong>30%</strong></td><td>$9 ÷ $30 × 100</td></tr>
+            <tr><td>Conversion rate</td><td class="num">10%</td><td>1 order from every 10 clicks</td></tr>
+            <tr><td>Maximum cost per click</td><td class="num"><strong>$0.90</strong></td><td>10% × $9</td></tr></tbody></table>
+            <p class="exnote">On those numbers, a $1.20 click needs a better conversion rate, a higher price or a lower bid. At 10% conversion it cannot pay for itself. <a href="#calculator">Run your own numbers ↓</a></p></div>
+        <div class="verdict" role="group" aria-label="Mark check 2 pass or fail">
+        <span class="vlabel">Your account:</span>
+        <button type="button" class="vbtn pass" data-v="pass" aria-pressed="false">✓ Pass</button>
+        <button type="button" class="vbtn fail" data-v="fail" aria-pressed="false">✕ Fail — fix it</button>
+        </div></div></article>
+<article class="check" data-cat="profit" data-n="3" data-title="Branded and non-branded sales split">
+        <div class="check-num">03</div><div class="check-body"><h3>Are branded and non-branded sales split?</h3><p>Branded search terms usually convert at a lower ACoS because the shopper already knows the brand. Mix them with category terms and the account looks healthier than it is. Split branded, category and competitor targeting before you judge performance.</p>
+        <div class="verdict" role="group" aria-label="Mark check 3 pass or fail">
+        <span class="vlabel">Your account:</span>
+        <button type="button" class="vbtn pass" data-v="pass" aria-pressed="false">✓ Pass</button>
+        <button type="button" class="vbtn fail" data-v="fail" aria-pressed="false">✕ Fail — fix it</button>
+        </div></div></article>
+<article class="check" data-cat="profit" data-n="4" data-title="TACoS read with total and organic sales">
+        <div class="check-num">04</div><div class="check-body"><h3>Is TACoS read with total sales and organic sales beside it?</h3><p>TACoS is ad spend divided by total sales. A falling TACoS does not prove organic sales rose. Check organic sales, total sales and ad spend as three separate lines. That is the only way to see whether ads are building organic sales or whether spend simply fell.</p>
+        <div class="verdict" role="group" aria-label="Mark check 4 pass or fail">
+        <span class="vlabel">Your account:</span>
+        <button type="button" class="vbtn pass" data-v="pass" aria-pressed="false">✓ Pass</button>
+        <button type="button" class="vbtn fail" data-v="fail" aria-pressed="false">✕ Fail — fix it</button>
+        </div></div></article></section><section class="cat" id="structure"><header class="cat-head"><span class="cat-range">Checks 5–9</span><h2>Structure checks</h2><p class="cat-sub">Can you see what each campaign is doing?</p>
+    <div class="cat-bar"><span class="cat-fill" data-fill="structure"></span></div><span class="cat-count" data-count="structure">0 / 5 passed</span></header>
+    <article class="check" data-cat="structure" data-n="5" data-title="Each ad group has a clear job">
+        <div class="check-num">05</div><div class="check-body"><h3>Does each ad group have a clear job?</h3><p>Discovery, exact match harvesting, branded defense, competitor targeting and product targeting are different jobs. When they share one campaign, budget and bids serve the loudest term, not the best term.</p>
+        <div class="verdict" role="group" aria-label="Mark check 5 pass or fail">
+        <span class="vlabel">Your account:</span>
+        <button type="button" class="vbtn pass" data-v="pass" aria-pressed="false">✓ Pass</button>
+        <button type="button" class="vbtn fail" data-v="fail" aria-pressed="false">✕ Fail — fix it</button>
+        </div></div></article>
+<article class="check" data-cat="structure" data-n="6" data-title="Hero ASINs have their own structure">
+        <div class="check-num">06</div><div class="check-body"><h3>Are too many ASINs sharing one ad group?</h3><p>Five products in one ad group means one budget, shared keywords and weak data per product. A strong ASIN can hide a weak ASIN for months. Hero products need their own structure so spend, ACoS and conversion rate can be read at ASIN level.</p>
+        <div class="verdict" role="group" aria-label="Mark check 6 pass or fail">
+        <span class="vlabel">Your account:</span>
+        <button type="button" class="vbtn pass" data-v="pass" aria-pressed="false">✓ Pass</button>
+        <button type="button" class="vbtn fail" data-v="fail" aria-pressed="false">✕ Fail — fix it</button>
+        </div></div></article>
+<article class="check" data-cat="structure" data-n="7" data-title="Auto campaigns feed exact match">
+        <div class="check-num">07</div><div class="check-body"><h3>Do auto campaigns feed exact match campaigns?</h3><p>Auto targeting and broad match are research tools. When a search term sells more than once at a fair ACoS, move it into exact match with its own bid and budget control. If winners stay buried in auto campaigns, you cannot protect them when spend rises.</p>
+        <div class="verdict" role="group" aria-label="Mark check 7 pass or fail">
+        <span class="vlabel">Your account:</span>
+        <button type="button" class="vbtn pass" data-v="pass" aria-pressed="false">✓ Pass</button>
+        <button type="button" class="vbtn fail" data-v="fail" aria-pressed="false">✕ Fail — fix it</button>
+        </div></div></article>
+<article class="check" data-cat="structure" data-n="8" data-title="Campaigns are not bidding against each other">
+        <div class="check-num">08</div><div class="check-body"><h3>Are campaigns bidding against each other?</h3><p>The same search term can trigger several campaigns at once. Without negative keywords in the discovery campaigns, your own ads compete for the same click and the data splits across campaigns. Check duplicate search terms across auto, broad, phrase and exact.</p>
+        <div class="verdict" role="group" aria-label="Mark check 8 pass or fail">
+        <span class="vlabel">Your account:</span>
+        <button type="button" class="vbtn pass" data-v="pass" aria-pressed="false">✓ Pass</button>
+        <button type="button" class="vbtn fail" data-v="fail" aria-pressed="false">✕ Fail — fix it</button>
+        </div></div></article>
+<article class="check" data-cat="structure" data-n="9" data-title="Sponsored Brands and Display have a named job">
+        <div class="check-num">09</div><div class="check-body"><h3>Are Sponsored Brands and Sponsored Display doing a named job?</h3><p>Sponsored Brands should build brand search, store traffic or a clear category push. Sponsored Display should retarget viewers, defend detail pages or reach a defined audience. If nobody can say what the campaign is for, it is spend without a test.</p>
+        <div class="verdict" role="group" aria-label="Mark check 9 pass or fail">
+        <span class="vlabel">Your account:</span>
+        <button type="button" class="vbtn pass" data-v="pass" aria-pressed="false">✓ Pass</button>
+        <button type="button" class="vbtn fail" data-v="fail" aria-pressed="false">✕ Fail — fix it</button>
+        </div></div></article></section><section class="cat" id="search"><header class="cat-head"><span class="cat-range">Checks 10–14</span><h2>Search term checks</h2><p class="cat-sub">Where is wasted spend hiding?</p>
+    <div class="cat-bar"><span class="cat-fill" data-fill="search"></span></div><span class="cat-count" data-count="search">0 / 5 passed</span></header>
+    <article class="check" data-cat="search" data-n="10" data-title="Zero-order search term spend totaled">
+        <div class="check-num">10</div><div class="check-body"><h3>How much spend went to search terms with zero orders?</h3><p>Filter the search term report for clicks with zero orders and sort by spend. Add that spend up. That total is the first hard number in the audit. Read the top terms as shopper language, not just rows in a sheet.</p>
+        <div class="verdict" role="group" aria-label="Mark check 10 pass or fail">
+        <span class="vlabel">Your account:</span>
+        <button type="button" class="vbtn pass" data-v="pass" aria-pressed="false">✓ Pass</button>
+        <button type="button" class="vbtn fail" data-v="fail" aria-pressed="false">✕ Fail — fix it</button>
+        </div></div></article>
+<article class="check" data-cat="search" data-n="11" data-title="Irrelevant search terms negated fast">
+        <div class="check-num">11</div><div class="check-body"><h3>Are irrelevant search terms negated fast?</h3><p>If the shopper asked for a size, material, use case or product type you do not sell, add a negative exact or negative phrase keyword. Do not wait for a large click count when the intent is clearly wrong.</p>
+        <div class="verdict" role="group" aria-label="Mark check 11 pass or fail">
+        <span class="vlabel">Your account:</span>
+        <button type="button" class="vbtn pass" data-v="pass" aria-pressed="false">✓ Pass</button>
+        <button type="button" class="vbtn fail" data-v="fail" aria-pressed="false">✕ Fail — fix it</button>
+        </div></div></article>
+<article class="check" data-cat="search" data-n="12" data-title="Click threshold set from conversion rate">
+        <div class="check-num">12</div><div class="check-body"><h3>Is your click threshold based on your conversion rate?</h3><p>A term with no orders after a few clicks may just need more data. A term with clicks far past your normal clicks per order is a different case. Set the threshold from your own conversion rate, then apply it the same way every week.</p>
+        <div class="verdict" role="group" aria-label="Mark check 12 pass or fail">
+        <span class="vlabel">Your account:</span>
+        <button type="button" class="vbtn pass" data-v="pass" aria-pressed="false">✓ Pass</button>
+        <button type="button" class="vbtn fail" data-v="fail" aria-pressed="false">✕ Fail — fix it</button>
+        </div></div></article>
+<article class="check" data-cat="search" data-n="13" data-title="Winning terms harvested into exact match">
+        <div class="check-num">13</div><div class="check-body"><h3>Are converting search terms harvested with their own bids?</h3><p>Winning terms need exact match control, a bid set from break-even cost per click and enough budget to stay live through the selling day. Harvesting is where discovery spend turns into steady sales.</p>
+        <div class="verdict" role="group" aria-label="Mark check 13 pass or fail">
+        <span class="vlabel">Your account:</span>
+        <button type="button" class="vbtn pass" data-v="pass" aria-pressed="false">✓ Pass</button>
+        <button type="button" class="vbtn fail" data-v="fail" aria-pressed="false">✕ Fail — fix it</button>
+        </div></div></article>
+<article class="check" data-cat="search" data-n="14" data-title="Product targets checked like keywords">
+        <div class="check-num">14</div><div class="check-body"><h3>Are product targets checked like keywords?</h3><p>ASIN targets and category targets can burn budget on detail pages where your offer loses on price, rating or delivery promise. Check spend, clicks, orders and ACoS by target. Pause or negate targets that spend without selling.</p>
+        <div class="verdict" role="group" aria-label="Mark check 14 pass or fail">
+        <span class="vlabel">Your account:</span>
+        <button type="button" class="vbtn pass" data-v="pass" aria-pressed="false">✓ Pass</button>
+        <button type="button" class="vbtn fail" data-v="fail" aria-pressed="false">✕ Fail — fix it</button>
+        </div></div></article></section><aside class="callout" id="high-acos"><span class="callout-tag">Seller question</span><h2>Why is my Amazon ACoS so high?</h2>
+        <p>High ACoS usually comes from four places: search terms that never convert, broad or auto match pulling in weak intent, bids above what a click is worth, or a listing that does not convert the traffic it gets. The first three are campaign fixes. The fourth is a listing and offer fix. Cutting every bid treats all four as the same problem, and that is why ACoS often stays high after bid cuts.</p>
+        <div class="four"><div><strong>1</strong>Terms that never convert</div><div><strong>2</strong>Weak-intent match types</div><div><strong>3</strong>Bids above click value</div><div><strong>4</strong>A listing that doesn't close</div></div></aside><section class="cat" id="bids"><header class="cat-head"><span class="cat-range">Checks 15–19</span><h2>Bid, placement & budget checks</h2><p class="cat-sub">Is spend going to the best clicks?</p>
+    <div class="cat-bar"><span class="cat-fill" data-fill="bids"></span></div><span class="cat-count" data-count="bids">0 / 5 passed</span></header>
+    <article class="check" data-cat="bids" data-n="15" data-title="Bids set from margin, not suggestions">
+        <div class="check-num">15</div><div class="check-body"><h3>Are bids set from margin, not from Amazon suggestions?</h3><p>Compare cost per click with your maximum cost per click by ASIN. Terms above the ceiling need a lower bid, a better conversion rate or a clear launch reason. Terms well below target ACoS with low impression share may earn a careful bid rise.</p>
+        <div class="verdict" role="group" aria-label="Mark check 15 pass or fail">
+        <span class="vlabel">Your account:</span>
+        <button type="button" class="vbtn pass" data-v="pass" aria-pressed="false">✓ Pass</button>
+        <button type="button" class="vbtn fail" data-v="fail" aria-pressed="false">✕ Fail — fix it</button>
+        </div></div></article>
+<article class="check" data-cat="bids" data-n="16" data-title="Bidding strategy matches campaign job">
+        <div class="check-num">16</div><div class="check-body"><h3>Does bidding strategy match the campaign job?</h3><p>Dynamic bids down only suits discovery and weak conversion history. Dynamic bids up and down belongs on terms with proven conversion, because Amazon can raise the bid when a click looks more likely to sell. Fixed bids suit tight control tests. A default setting left in place for a year is not a strategy.</p>
+        <div class="verdict" role="group" aria-label="Mark check 16 pass or fail">
+        <span class="vlabel">Your account:</span>
+        <button type="button" class="vbtn pass" data-v="pass" aria-pressed="false">✓ Pass</button>
+        <button type="button" class="vbtn fail" data-v="fail" aria-pressed="false">✕ Fail — fix it</button>
+        </div></div></article>
+<article class="check" data-cat="bids" data-n="17" data-title="Placement adjustments match placement data">
+        <div class="check-num">17</div><div class="check-body"><h3>Do placement adjustments match placement data?</h3><p>Compare top of search, rest of search and product pages on conversion rate and ACoS. A large top of search adjustment only earns its place when top of search converts better. Product page spend needs the same test, because detail page shoppers compare price, rating and delivery side by side.</p>
+        <div class="verdict" role="group" aria-label="Mark check 17 pass or fail">
+        <span class="vlabel">Your account:</span>
+        <button type="button" class="vbtn pass" data-v="pass" aria-pressed="false">✓ Pass</button>
+        <button type="button" class="vbtn fail" data-v="fail" aria-pressed="false">✕ Fail — fix it</button>
+        </div></div></article>
+<article class="check" data-cat="bids" data-n="18" data-title="Time-in-budget report checked">
+        <div class="check-num">18</div><div class="check-body"><h3>Do proven campaigns run out of budget early?</h3><p>A campaign that hits its daily budget by midday loses evening shoppers. Check the time-in-budget report for average time in budget, plus missed impressions, clicks and sales where Amazon shows them. Move budget from weak campaigns first. Raising total spend before moving budget pays twice for the same leak.</p>
+        <div class="verdict" role="group" aria-label="Mark check 18 pass or fail">
+        <span class="vlabel">Your account:</span>
+        <button type="button" class="vbtn pass" data-v="pass" aria-pressed="false">✓ Pass</button>
+        <button type="button" class="vbtn fail" data-v="fail" aria-pressed="false">✕ Fail — fix it</button>
+        </div></div></article>
+<article class="check" data-cat="bids" data-n="19" data-title="Budget follows result, not habit">
+        <div class="check-num">19</div><div class="check-body"><h3>Is spend spread by result or spread evenly?</h3><p>Even budgets feel fair and perform badly. Proven exact terms, branded defense and strong product targets should be funded before loose discovery. Budget follows orders and profit, not habit.</p>
+        <div class="verdict" role="group" aria-label="Mark check 19 pass or fail">
+        <span class="vlabel">Your account:</span>
+        <button type="button" class="vbtn pass" data-v="pass" aria-pressed="false">✓ Pass</button>
+        <button type="button" class="vbtn fail" data-v="fail" aria-pressed="false">✕ Fail — fix it</button>
+        </div></div></article></section><section class="cat" id="listing"><header class="cat-head"><span class="cat-range">Checks 20–23</span><h2>Listing checks</h2><p class="cat-sub">Is the page losing the sale after the click?</p>
+    <div class="cat-bar"><span class="cat-fill" data-fill="listing"></span></div><span class="cat-count" data-count="listing">0 / 4 passed</span></header>
+    <article class="check" data-cat="listing" data-n="20" data-title="Main image matches the search term">
+        <div class="check-num">20</div><div class="check-body"><h3>Does the main image match the search term in one glance?</h3><p>The shopper clicked for a reason: size, color, count, use case or result. The main image, title and price must confirm that reason fast. If the image could belong to any rival product, click-through rate and conversion rate both suffer.</p>
+        <div class="verdict" role="group" aria-label="Mark check 20 pass or fail">
+        <span class="vlabel">Your account:</span>
+        <button type="button" class="vbtn pass" data-v="pass" aria-pressed="false">✓ Pass</button>
+        <button type="button" class="vbtn fail" data-v="fail" aria-pressed="false">✕ Fail — fix it</button>
+        </div></div></article>
+<article class="check" data-cat="listing" data-n="21" data-title="Title answers the buying question">
+        <div class="check-num">21</div><div class="check-body"><h3>Does the title answer the exact buying question?</h3><p>Title, bullet points and A+ Content should state size, count, material, fit and use in plain words. Keyword stuffing does not help when the shopper still cannot tell whether the product fits the job.</p>
+        <div class="verdict" role="group" aria-label="Mark check 21 pass or fail">
+        <span class="vlabel">Your account:</span>
+        <button type="button" class="vbtn pass" data-v="pass" aria-pressed="false">✓ Pass</button>
+        <button type="button" class="vbtn fail" data-v="fail" aria-pressed="false">✕ Fail — fix it</button>
+        </div></div></article>
+<article class="check" data-cat="listing" data-n="22" data-title="Price, rating and reviews fair vs rivals">
+        <div class="check-num">22</div><div class="check-body"><h3>Are price, rating and review count fair against the top rivals?</h3><p>Search your main term and compare the top organic listings. If your price is far above rivals with no clear reason on the page, or your rating and review count lag behind, ads will look weak even when targeting is right. Fix the offer before you buy more clicks.</p>
+        <div class="verdict" role="group" aria-label="Mark check 22 pass or fail">
+        <span class="vlabel">Your account:</span>
+        <button type="button" class="vbtn pass" data-v="pass" aria-pressed="false">✓ Pass</button>
+        <button type="button" class="vbtn fail" data-v="fail" aria-pressed="false">✕ Fail — fix it</button>
+        </div></div></article>
+<article class="check" data-cat="listing" data-n="23" data-title="Listing healthy, in stock, Buy Box held">
+        <div class="check-num">23</div><div class="check-body"><h3>Is the listing healthy and in stock?</h3><p>Suppressed variants, missing images, broken variation families, low stock and slow delivery promises kill conversion while ads keep spending. Check listing health, inventory, Buy Box status and delivery date before you blame the campaign.</p>
+        <div class="verdict" role="group" aria-label="Mark check 23 pass or fail">
+        <span class="vlabel">Your account:</span>
+        <button type="button" class="vbtn pass" data-v="pass" aria-pressed="false">✓ Pass</button>
+        <button type="button" class="vbtn fail" data-v="fail" aria-pressed="false">✕ Fail — fix it</button>
+        </div></div></article></section><aside class="callout" id="clicks-no-sales"><span class="callout-tag">Seller question</span><h2>Why do I get Amazon ad clicks but no sales?</h2>
+        <p>Read the search term report first. If the terms do not describe your product, targeting is the problem. If the terms match the product but orders do not follow, compare ad conversion rate with Unit Session Percentage in Business Reports. When both are weak, the listing, price, rating or delivery promise is the problem. A negative keyword cannot fix a page that does not sell.</p>
+        <p>This is where a good audit earns its keep. At Brandeonix, PPC work is read beside listing SEO, A+ Content, conversion rate and profit, not as bids alone. That wider view stops the common loop of cutting bids, losing sales, raising bids and landing back at the same ACoS.</p></aside><section class="cat" id="measure"><header class="cat-head"><span class="cat-range">Checks 24–27</span><h2>Measurement checks</h2><p class="cat-sub">Can you prove what changed?</p>
+    <div class="cat-bar"><span class="cat-fill" data-fill="measure"></span></div><span class="cat-count" data-count="measure">0 / 4 passed</span></header>
+    <article class="check" data-cat="measure" data-n="24" data-title="Change history kept and trusted">
+        <div class="check-num">24</div><div class="check-body"><h3>Is there a change history you can trust?</h3><p>Bulk uploads, bid rules, agency work and Amazon recommendations can all change an account. Keep a simple log: date, campaign, change, reason and result after enough clicks. Without that log, every ACoS move becomes a guess.</p>
+        <div class="verdict" role="group" aria-label="Mark check 24 pass or fail">
+        <span class="vlabel">Your account:</span>
+        <button type="button" class="vbtn pass" data-v="pass" aria-pressed="false">✓ Pass</button>
+        <button type="button" class="vbtn fail" data-v="fail" aria-pressed="false">✕ Fail — fix it</button>
+        </div></div></article>
+<article class="check" data-cat="measure" data-n="25" data-title="Amazon recommendations tested, not obeyed">
+        <div class="check-num">25</div><div class="check-body"><h3>Are Amazon recommendations treated as advice, not orders?</h3><p>Amazon Ads recommendations, suggested bids and budget suggestions can point to a missed term or a capped campaign. They do not know your margin. Test a recommendation on a small set of terms, measure orders and profit, then keep or reject it.</p>
+        <div class="verdict" role="group" aria-label="Mark check 25 pass or fail">
+        <span class="vlabel">Your account:</span>
+        <button type="button" class="vbtn pass" data-v="pass" aria-pressed="false">✓ Pass</button>
+        <button type="button" class="vbtn fail" data-v="fail" aria-pressed="false">✕ Fail — fix it</button>
+        </div></div></article>
+<article class="check" data-cat="measure" data-n="26" data-title="Amazon Marketing Cloud used for a real question">
+        <div class="check-num">26</div><div class="check-body"><h3>Is Amazon Marketing Cloud used for a real question?</h3><p>Amazon Marketing Cloud can help with repeat purchase, audience overlap and path to purchase questions for brands with enough data. It is not a badge to collect. Use it when a named question will change budget, audience or creative decisions.</p>
+        <div class="verdict" role="group" aria-label="Mark check 26 pass or fail">
+        <span class="vlabel">Your account:</span>
+        <button type="button" class="vbtn pass" data-v="pass" aria-pressed="false">✓ Pass</button>
+        <button type="button" class="vbtn fail" data-v="fail" aria-pressed="false">✕ Fail — fix it</button>
+        </div></div></article>
+<article class="check" data-cat="measure" data-n="27" data-title="Next fixes ranked by money, with owner and date">
+        <div class="check-num">27</div><div class="check-body"><h3>Is the next fix ranked by money?</h3><p>End the audit with a short list: wasted spend to cut, winning terms to fund, listing fixes to make and tests to run. Each item needs an owner and a date. A long report with no order of work does not change the account.</p>
+        <div class="verdict" role="group" aria-label="Mark check 27 pass or fail">
+        <span class="vlabel">Your account:</span>
+        <button type="button" class="vbtn pass" data-v="pass" aria-pressed="false">✓ Pass</button>
+        <button type="button" class="vbtn fail" data-v="fail" aria-pressed="false">✕ Fail — fix it</button>
+        </div></div></article></section>
+
+<section class="block" id="your-score">
+<h2>What should you do with your audit score?</h2>
+<p>If you scored 23 or more, scale proven terms in small steps and keep the weekly search term check. If you scored 16 to 22, fix the failed checks before you add budget. If you scored 15 or less, pause scaling and rebuild the base: break-even ACoS, structure, negatives and listing health.</p>
+<div class="fixlist" aria-live="polite">
+<h3 style="font-size:20px">Your fix list, in audit order</h3>
+<p class="empty" id="fixEmpty">Nothing here yet. Mark a check “Fail” above and it lands on this list — wasted spend first, then budget for winners, then listing fixes.</p>
+<ol id="fixOl"></ol>
+<div class="actions">
+<button type="button" class="btn ghost" id="copyBtn">Copy my score &amp; fix list</button>
+<button type="button" class="btn ghost" id="dlBtn">Download checklist (.txt)</button>
+<button type="button" class="btn ghost" id="resetBtn">Reset score</button>
+</div>
+<p class="empty" id="copyMsg" role="status"></p>
+</div>
+</section>
+
+<section class="block" id="often">
+<h2>How often should you run an Amazon PPC audit?</h2>
+<p>Run a full audit every quarter and before Prime Day, Q4 and a major launch. Check search terms and wasted spend weekly when spend is active. Bids, placements and budgets need a monthly read against break-even ACoS and TACoS. Small, steady checks beat one large clean-up after months of drift.</p>
+</section>
+
+<section class="block" id="hire">
+<h2>Should you fix Amazon PPC yourself or hire an agency?</h2>
+<p>Fix it yourself when spend is small, you have time each week and you can read search term, placement and Business Reports data with care. Hire help when spend is rising, ACoS sits above break-even, several ASINs share one structure, or listing conversion and ads need work at the same time. The right question is not who clicks the buttons. It is who owns the numbers and the fix list.</p>
+<p>That is the standard the <a href="https://brandeonix.com/amazon-ppc-management/">Brandeonix Amazon PPC team</a> works to: profit math first, search terms second, bids after that, and listing conversion beside every campaign decision. No fake numbers, no promise that spend alone will fix a weak page.</p>
+</section>
+
+<div class="cta-final">
+<h2>Want a second pair of eyes on the numbers?</h2>
+<p>Bring your last 60 days of ad spend, your hero ASINs and the score you gave your account. The audit will show where money leaks, where sales are capped and which fix should come first.</p>
+<a class="btn" href="https://brandeonix.com/get-started/">Request Your Free Amazon Account Audit</a>
+</div>
+
+<section class="block" id="faq">
+<h2>Amazon PPC audit FAQ</h2>
+<details><summary>How do I audit my Amazon PPC account?</summary><p>Pull 60 days of search term, targeting and placement reports, a bulk operations file and Business Reports. Check break-even ACoS first, then structure, wasted spend, bids, placements, budgets and listing conversion. Rank fixes by money, not by how easy they look.</p></details>
+<details><summary>What does an Amazon PPC audit include?</summary><p>A full audit covers profit margin, campaign structure, match types, negative keywords, search term harvesting, product targeting, bidding strategy, placement adjustments, budget pacing, listing health, TACoS and change history.</p></details>
+<details><summary>Why is my Amazon ACoS so high?</summary><p>The usual causes are non-converting search terms, loose auto or broad match, bids above the value of a click and a listing that does not convert. Check search terms and conversion rate before you cut bids across the account.</p></details>
+<details><summary>How much wasted ad spend is normal on Amazon?</summary><p>There is no safe normal number for every brand. Measure your own wasted spend: clicks with zero orders, sorted by spend, over 60 days. If that total can fund your best exact terms for days, it is too high for your account.</p></details>
+<details><summary>Why do my Amazon ads get clicks but no sales?</summary><p>Either the search terms do not match the product, or the listing and offer do not close the sale. Compare ad conversion rate with Unit Session Percentage, then check price, rating, main image, stock and delivery promise against top rivals.</p></details>
+<details><summary>How often should I audit Amazon PPC?</summary><p>Full audit every quarter and before peak events. Search terms weekly, bids and budgets monthly. Launch accounts need closer checks until conversion data is steady.</p></details>
+<details><summary>When should I hire an Amazon PPC agency?</summary><p>Hire help when ad spend is material, ACoS sits above break-even, structure is hard to read or ads and listing work must move together. Ask the agency to show its audit method, its fix order and how profit will be judged.</p></details>
+</section>
+
+<section class="block" id="printable">
+<h2>Printable Amazon PPC audit checklist: pass or fail</h2>
+<p>Print this table or copy it into a sheet. Mark each check pass or fail, then fix failed checks in money order: wasted spend first, then budget for winners, then listing fixes. Your marks above carry into this table as you go.</p>
+<div class="print-wrap"><table><thead><tr><th>#</th><th>Check</th><th style="text-align:center">Pass</th><th style="text-align:center">Fail</th></tr></thead>
+<tbody><tr data-row="1"><td class="num">1</td><td>Break-even ACoS known for every hero ASIN</td><td class="box" data-box="pass">☐</td><td class="box" data-box="fail">☐</td></tr><tr data-row="2"><td class="num">2</td><td>Maximum cost per click known</td><td class="box" data-box="pass">☐</td><td class="box" data-box="fail">☐</td></tr><tr data-row="3"><td class="num">3</td><td>Branded and non-branded sales split</td><td class="box" data-box="pass">☐</td><td class="box" data-box="fail">☐</td></tr><tr data-row="4"><td class="num">4</td><td>TACoS read with total and organic sales</td><td class="box" data-box="pass">☐</td><td class="box" data-box="fail">☐</td></tr><tr data-row="5"><td class="num">5</td><td>Each ad group has a clear job</td><td class="box" data-box="pass">☐</td><td class="box" data-box="fail">☐</td></tr><tr data-row="6"><td class="num">6</td><td>Hero ASINs have their own structure</td><td class="box" data-box="pass">☐</td><td class="box" data-box="fail">☐</td></tr><tr data-row="7"><td class="num">7</td><td>Auto campaigns feed exact match</td><td class="box" data-box="pass">☐</td><td class="box" data-box="fail">☐</td></tr><tr data-row="8"><td class="num">8</td><td>Campaigns are not bidding against each other</td><td class="box" data-box="pass">☐</td><td class="box" data-box="fail">☐</td></tr><tr data-row="9"><td class="num">9</td><td>Sponsored Brands and Display have a named job</td><td class="box" data-box="pass">☐</td><td class="box" data-box="fail">☐</td></tr><tr data-row="10"><td class="num">10</td><td>Zero-order search term spend totaled</td><td class="box" data-box="pass">☐</td><td class="box" data-box="fail">☐</td></tr><tr data-row="11"><td class="num">11</td><td>Irrelevant search terms negated fast</td><td class="box" data-box="pass">☐</td><td class="box" data-box="fail">☐</td></tr><tr data-row="12"><td class="num">12</td><td>Click threshold set from conversion rate</td><td class="box" data-box="pass">☐</td><td class="box" data-box="fail">☐</td></tr><tr data-row="13"><td class="num">13</td><td>Winning terms harvested into exact match</td><td class="box" data-box="pass">☐</td><td class="box" data-box="fail">☐</td></tr><tr data-row="14"><td class="num">14</td><td>Product targets checked like keywords</td><td class="box" data-box="pass">☐</td><td class="box" data-box="fail">☐</td></tr><tr data-row="15"><td class="num">15</td><td>Bids set from margin, not suggestions</td><td class="box" data-box="pass">☐</td><td class="box" data-box="fail">☐</td></tr><tr data-row="16"><td class="num">16</td><td>Bidding strategy matches campaign job</td><td class="box" data-box="pass">☐</td><td class="box" data-box="fail">☐</td></tr><tr data-row="17"><td class="num">17</td><td>Placement adjustments match placement data</td><td class="box" data-box="pass">☐</td><td class="box" data-box="fail">☐</td></tr><tr data-row="18"><td class="num">18</td><td>Time-in-budget report checked</td><td class="box" data-box="pass">☐</td><td class="box" data-box="fail">☐</td></tr><tr data-row="19"><td class="num">19</td><td>Budget follows result, not habit</td><td class="box" data-box="pass">☐</td><td class="box" data-box="fail">☐</td></tr><tr data-row="20"><td class="num">20</td><td>Main image matches the search term</td><td class="box" data-box="pass">☐</td><td class="box" data-box="fail">☐</td></tr><tr data-row="21"><td class="num">21</td><td>Title answers the buying question</td><td class="box" data-box="pass">☐</td><td class="box" data-box="fail">☐</td></tr><tr data-row="22"><td class="num">22</td><td>Price, rating and reviews fair vs rivals</td><td class="box" data-box="pass">☐</td><td class="box" data-box="fail">☐</td></tr><tr data-row="23"><td class="num">23</td><td>Listing healthy, in stock, Buy Box held</td><td class="box" data-box="pass">☐</td><td class="box" data-box="fail">☐</td></tr><tr data-row="24"><td class="num">24</td><td>Change history kept and trusted</td><td class="box" data-box="pass">☐</td><td class="box" data-box="fail">☐</td></tr><tr data-row="25"><td class="num">25</td><td>Amazon recommendations tested, not obeyed</td><td class="box" data-box="pass">☐</td><td class="box" data-box="fail">☐</td></tr><tr data-row="26"><td class="num">26</td><td>Amazon Marketing Cloud used for a real question</td><td class="box" data-box="pass">☐</td><td class="box" data-box="fail">☐</td></tr><tr data-row="27"><td class="num">27</td><td>Next fixes ranked by money, with owner and date</td><td class="box" data-box="pass">☐</td><td class="box" data-box="fail">☐</td></tr></tbody></table></div>
+<p class="yourscore">Your score: <span id="printScore">____</span> / 27</p>
+</section>
+</main>
+</div>
+
+<footer><div class="foot-in">
+<span>Amazon PPC Audit Checklist 2027 · 27 checks · profit first, bids last</span>
+<span><a href="https://brandeonix.com/amazon-ppc-management/">Brandeonix Amazon PPC team</a> · <a href="https://brandeonix.com/get-started/">Request Your Free Amazon Account Audit</a></span>
+</div></footer>
+
+<div class="sticky-score" aria-live="polite">
+<span class="ss-num" id="ssNum">0/27</span>
+<span class="ss-txt" id="ssTxt">Mark checks pass or fail to get your verdict.</span>
+<a class="btn" href="https://brandeonix.com/get-started/">Free audit</a>
+</div>
+
+<script>
+(function(){
+var state={}; // n -> pass|fail, this visit only
+var checks=[].slice.call(document.querySelectorAll('.check'));
+var cats={profit:[1,4],structure:[5,9],search:[10,14],bids:[15,19],listing:[20,23],measure:[24,27]};
+function $(id){return document.getElementById(id)}
+function verdict(score,answered){
+  if(!answered)return['Score your account as you read','Mark each check pass or fail. Your verdict and fix list build themselves below.','Mark checks pass or fail to get your verdict.'];
+  if(answered<27)return['Keep going — '+answered+' of 27 marked','Finish all 27 for a verdict you can trust. The band lights up when you are done.','Keep going — '+(27-answered)+' checks left.'];
+  if(score>=23)return['Healthy account','Main leaks are closed. Scale proven terms slowly and recheck every month.','Healthy. Scale proven terms slowly.'];
+  if(score>=16)return['Sales in, profit leaking','Fix the failed checks before you raise budgets.','Fix your fails before raising budgets.'];
+  return['Stop scaling','Spend is running ahead of the numbers. Fix profit math and search terms first.','Stop scaling. Fix profit math first.'];
+}
+function render(){
+  var score=0,answered=0,fails=[];
+  checks.forEach(function(c){
+    var n=+c.dataset.n,v=state[n];
+    c.classList.toggle('is-pass',v==='pass');c.classList.toggle('is-fail',v==='fail');
+    c.querySelectorAll('.vbtn').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.v===v?'true':'false')});
+    if(v){answered++;if(v==='pass')score++;else fails.push(c)}
+    var row=document.querySelector('tr[data-row="'+n+'"]');
+    if(row){row.className=v==='pass'?'done-pass':v==='fail'?'done-fail':'';
+      row.querySelector('[data-box="pass"]').textContent=v==='pass'?'☑':'☐';
+      row.querySelector('[data-box="fail"]').textContent=v==='fail'?'☑':'☐';}
+  });
+  Object.keys(cats).forEach(function(k){
+    var a=cats[k][0],b=cats[k][1],p=0;
+    for(var i=a;i<=b;i++)if(state[i]==='pass')p++;
+    var f=document.querySelector('[data-fill="'+k+'"]'),ct=document.querySelector('[data-count="'+k+'"]');
+    if(f)f.style.width=(p/(b-a+1)*100)+'%';
+    if(ct)ct.textContent=p+' / '+(b-a+1)+' passed';
+  });
+  $('dialScore').textContent=score;$('pillScore').textContent=score+' / 27';
+  $('ssNum').textContent=score+'/27';
+  $('printScore').textContent=answered?score:'____';
+  var arc=$('arc');arc.style.strokeDashoffset=515-(515*score/27);
+  arc.style.stroke=answered===27?(score>=23?'#4cc38a':score>=16?'#f59e42':'#ff8a7a'):'#f59e42';
+  var v=verdict(score,answered);
+  $('dialVerdict').textContent=v[0];$('dialNote').textContent=v[1];$('ssTxt').textContent=v[2];
+  document.querySelectorAll('.band').forEach(function(bd){
+    var band=score>=23?'good':score>=16?'mid':'bad';
+    bd.classList.toggle('lit',answered===27&&bd.dataset.band===band);
+  });
+  var ol=$('fixOl');ol.innerHTML='';
+  fails.forEach(function(c){var li=document.createElement('li');
+    li.innerHTML='<strong>Check '+c.dataset.n+':</strong> '+c.dataset.title;ol.appendChild(li)});
+  $('fixEmpty').style.display=fails.length?'none':'block';
+  if(fails.length&&answered===27)$('fixEmpty').style.display='none';
+  return{score:score,answered:answered,fails:fails};
+}
+checks.forEach(function(c){
+  c.querySelectorAll('.vbtn').forEach(function(b){
+    b.addEventListener('click',function(){
+      var n=+c.dataset.n;
+      state[n]=state[n]===b.dataset.v?undefined:b.dataset.v;
+      render();
+    });
+  });
+});
+document.querySelectorAll('.filters button').forEach(function(btn){
+  btn.addEventListener('click',function(){
+    document.querySelectorAll('.filters button').forEach(function(x){x.setAttribute('aria-pressed','false')});
+    btn.setAttribute('aria-pressed','true');
+    var f=btn.dataset.filter;
+    checks.forEach(function(c){
+      var show=f==='all'||c.dataset.cat===f||(f==='fail'&&state[+c.dataset.n]==='fail');
+      c.style.display=show?'':'none';
+    });
+    document.querySelectorAll('.cat').forEach(function(s){
+      var any=[].slice.call(s.querySelectorAll('.check')).some(function(c){return c.style.display!=='none'});
+      s.style.display=any?'':'none';
+    });
+    if(f!=='all')$('checks-intro').scrollIntoView({behavior:'smooth',block:'start'});
+  });
+});
+function money(x){return '$'+x.toFixed(2)}
+function calc(){
+  var price=parseFloat($('cPrice').value)||0,profit=parseFloat($('cProfit').value)||0,
+      conv=(parseFloat($('cConv').value)||0)/100,cpc=parseFloat($('cCpc').value)||0;
+  var be=price>0?profit/price*100:0,max=conv*profit;
+  $('oBe').textContent=be.toFixed(1)+'%';
+  $('oMax').textContent=money(max);
+  $('oClicks').textContent=conv>0?Math.round(1/conv):'—';
+  var el=$('oVerdict');
+  if(!price||!profit||!conv){el.textContent='Enter price, profit and conversion rate to see your bid ceiling.';return}
+  if(cpc<=max)el.innerHTML='At '+money(cpc)+' a click, you are inside your '+money(max)+' ceiling. This click can pay for itself — ACoS has room up to '+be.toFixed(1)+'% before the ad sale loses money.';
+  else el.innerHTML='At '+money(cpc)+' a click, you are <strong>'+money(cpc-max)+' over</strong> your '+money(max)+' ceiling. That click needs a better conversion rate, a higher price or a lower bid. At this conversion rate it cannot pay for itself.';
+}
+['cPrice','cProfit','cConv','cCpc'].forEach(function(id){$(id).addEventListener('input',calc)});
+calc();render();
+function summaryText(){
+  var r=render(),lines=['Amazon PPC Audit Checklist 2027 — my score: '+r.score+' / 27 ('+r.answered+' marked)',''];
+  if(r.fails.length){lines.push('Fix list, in audit order:');
+    r.fails.forEach(function(c,i){lines.push((i+1)+'. Check '+c.dataset.n+': '+c.dataset.title)});}
+  else lines.push('No failed checks marked yet.');
+  lines.push('','Break-even ACoS: '+$('oBe').textContent+' · Max CPC: '+$('oMax').textContent);
+  return lines.join('\n');
+}
+$('copyBtn').addEventListener('click',function(){
+  var t=summaryText();
+  function done(){$('copyMsg').textContent='Copied. Paste it into a sheet, a doc, or send it with your audit request.'}
+  if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(t).then(done,function(){$('copyMsg').textContent=t});
+  else $('copyMsg').textContent=t;
+});
+$('dlBtn').addEventListener('click',function(){
+  var all=checks.map(function(c){var v=state[+c.dataset.n];
+    return c.dataset.n+'. ['+(v==='pass'?'PASS':v==='fail'?'FAIL':'    ')+'] '+c.dataset.title}).join('\n');
+  var blob=new Blob([summaryText()+'\n\nAll 27 checks:\n'+all+'\n'],{type:'text/plain'});
+  var a=document.createElement('a');a.href=URL.createObjectURL(blob);
+  a.download='amazon-ppc-audit-checklist-2027.txt';document.body.appendChild(a);a.click();a.remove();
+  setTimeout(function(){URL.revokeObjectURL(a.href)},2000);
+});
+$('resetBtn').addEventListener('click',function(){state={};render();$('copyMsg').textContent='Score reset.'});
+window.addEventListener('scroll',function(){
+  var h=document.documentElement,p=h.scrollTop/(h.scrollHeight-h.clientHeight||1);
+  $('progress').style.width=(p*100)+'%';
+},{passive:true});
+})();
+</script>
+</body>
+</html>
