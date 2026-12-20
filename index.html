@@ -53,9 +53,6 @@ aside.toc{position:sticky;top:64px;align-self:start;padding:34px 0}
 .toc a{display:flex;justify-content:space-between;gap:8px;color:var(--body);text-decoration:none;font-size:14px;padding:7px 10px;border-radius:8px;border-left:2px solid var(--line)}
 .toc a:hover,.toc a.on{background:var(--paper);color:var(--ink);border-left-color:var(--amber)}
 .toc a span{font-family:"IBM Plex Mono",monospace;font-size:12px;color:var(--muted)}
-.toc .toc-cta{margin-top:18px;background:var(--navy);border-radius:14px;padding:16px;color:#c9d6ee;font-size:13.5px;line-height:1.55}
-.toc .toc-cta strong{color:#fff;display:block;font-size:14.5px;margin-bottom:5px}
-.toc .toc-cta .btn{display:block;text-align:center;margin-top:12px;padding:10px 12px;font-size:14px}
 main{padding:34px 0 30px;min-width:0}
 .lede{font-size:17.5px}
 section.block,.cat{margin-top:44px}
@@ -144,7 +141,6 @@ footer{border-top:1px solid var(--line);margin-top:50px}
 .sticky-score{position:fixed;left:0;right:0;bottom:0;z-index:55;background:var(--navy);color:#dbe4f5;padding:10px 16px calc(10px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));display:none;align-items:center;gap:14px;box-shadow:0 -8px 30px rgba(0,0,0,.25)}
 .sticky-score .ss-num{font-family:"IBM Plex Mono",monospace;font-size:20px;font-weight:600;color:#fff;white-space:nowrap}
 .sticky-score .ss-txt{font-size:13px;line-height:1.35;flex:1}
-.sticky-score .btn{padding:10px 15px;font-size:14px;white-space:nowrap}
 @media(max-width:920px){.wrap{grid-template-columns:1fr}aside.toc{display:none}.hero-in{grid-template-columns:1fr;padding-top:38px}.dial-card{max-width:420px}}
 @media(max-width:640px){.bands{grid-template-columns:1fr}.calc-grid{grid-template-columns:1fr 1fr}.calc-out{grid-template-columns:1fr}.check{grid-template-columns:1fr;padding:18px}.check-num{font-size:15px}.topnav{display:none}.score-pill{margin-left:auto}.sticky-score{display:flex}.foot-in{padding-bottom:130px}body{font-size:16px}}
 @media print{.topbar,.sticky-score,#progress,.filters,.verdict,.actions,aside.toc{display:none!important}.wrap{grid-template-columns:1fr}.hero{background:#fff;color:#000}.hero h1,.answer strong{color:#000}body{background:#fff}}
@@ -196,8 +192,6 @@ footer{border-top:1px solid var(--line);margin-top:50px}
 <a href="#measure">Measurement <span>24–27</span></a>
 <a href="#faq">FAQ <span>7</span></a>
 <a href="#printable">Printable checklist <span>☐</span></a>
-<div class="toc-cta"><strong>Want a second pair of eyes?</strong>Bring your last 60 days of spend and your score. We'll show where the money leaks first.
-<a class="btn" href="https://brandeonix.com/get-started/">Request Your Free Amazon Account Audit</a></div>
 </aside>
 
 <main>
@@ -527,7 +521,6 @@ footer{border-top:1px solid var(--line);margin-top:50px}
 <div class="sticky-score" aria-live="polite">
 <span class="ss-num" id="ssNum">0/27</span>
 <span class="ss-txt" id="ssTxt">Mark checks pass or fail to get your verdict.</span>
-<a class="btn" href="https://brandeonix.com/get-started/">Free audit</a>
 </div>
 
 <script>
